@@ -329,7 +329,7 @@ export default function ContactForm() {
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+7 (___) ___-__-__"
+                      placeholder="+971 (___) __-___-____"
                       autoComplete="tel"
                       style={{
                         ...inputStyle,
